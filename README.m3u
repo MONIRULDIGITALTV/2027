@@ -48,3 +48,38 @@ http://dvltv.cc:80/play/AT-ruBmlFcRuXP66cWyYYIJD-pQu03kxI8256L80P8o/ts
 #EXTINF:-1 tvg-chno="10" tvg-logo="https://tstatic.akash-go.com/cms-ui/images/custom-content/1781163068414.png" group-title="News",CHANNEL 1
 https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channel1bd.stream/playlist.m3u8
 http://103.238.115.159:8080/onebd/video.m3u8?token=ZIBOPLAYVS
+
+#EXTINF:-1 tvg-chno="11" tvg-logo="https://otapp.store/uploads/tv_image/sm/desh-tv.png" group-title="SM_IPTV",DESH TV HD
+https://tvsen6.aynaott.com/ryFkXfhmcgjfhfhfnf/index.m3u8
+
+#EXTINF:-1 tvg-chno="12" tvg-logo="https://i.imgur.com/bahWhBG.png" group-title="BANGLADESH",MY TV HD
+https://tvsen6.aynaott.com/XMpHxfjhxdhxjh/index.m3u8
+
+ #EXTINF:-1 xui-id="362" tvg-id="ATNEWS" tvg-name="ATN NEWS HD" tvg-logo="https://i.postimg.cc/c4JfyMwS/ATN-NEWS.png" tvg-chno="13" group-title="BD | News",ATN NEWS HD
+https://tvsen6.aynaott.com/da6WMXAksrtyhsysry/index.m3u8
+
+#EXTINF:-1 tvg-chno="14" tvg-id="21e75798-3b6a-4214-9d93-b3fecaa4e700" tvg-name="Bangla Vision" tvg-logo="https://s3.aynaott.com/storage/e86c14566b4d5b6dd68ac37dce4f6043" group-title="Recorded TV",BANGLA VISION HD
+https://tvsen5.aynaott.com/tgUzrtunsdrhnsn/index.m3u8
+
+#EXTINF:-1 tvg-chno="15" tvg-logo="https://otapp.store/uploads/tv_image/sm/bijoy-tv.png" group-title="SM_IPTV",BIJOY TV HD
+https://drk6xq0vhn.gpcdn.net/hls/bijoy_tv.m3u8
+https://tvsen6.aynaott.com/N8Xfbsdhsdhsdhb/index.m3u8
+
+#EXTINF:-1 tvg-chno="16" tvg-logo="https://i.postimg.cc/JzfXkfgw/Somoy-TV.jpg" group-title="BD | News",SOMOY TV HD
+https://tvsen6.aynaott.com/4Xcqdofghuighhufge/index.m3u8
+
+#EXTINF:-1 tvg-chno="17" tvg-logo="https://i.postimg.cc/pX1z2hJk/Independent-TV.jpg" group-title="BD | News",INDEPENDENT
+https://drk6xq0vhn.gpcdn.net/hls/independent_tv_720/index.m3u8
+
+#EXTINF:-1 tvg-chno="18" tvg-logo="https://i.postimg.cc/XYGFXjsK/MAASRANGA-TV-HD.jpg" group-title="BD | Bangla",MAASRANGA TV HD
+https://mtv.sunplex.live/MAASRANGA/index.m3u8
+
+#EXTINF:-1 tvg-chno="19" tvg-logo="https://i.postimg.cc/GhSGc8xr/Channel-24.jpg" group-title="BD | News",CHANNEL 24 HD
+https://drk6xq0vhn.gpcdn.net/hls/channel_24_720/index.m3u8
+https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channel24-sg-e8e.stream/tracks-v1a1/mono.m3u8
+
+#EXTINF:-1 tvg-chno="20" tvg-logo="https://i.postimg.cc/jdjy0QPD/Channel-9.jpg" group-title="BD | Bangla",CHANNEL 9 HD
+https://nkafmbewiff.gpcdn.net/tile_7/master.m3u8
+https://box.bbaria.net/Channel9/tracks-v1a1/index.m3u8
+https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channel9hd.stream/tracks-v1a1/mono.m3u8
+
