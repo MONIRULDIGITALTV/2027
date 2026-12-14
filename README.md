@@ -20,3 +20,8 @@
 # Owner: MONIRUL DIGITAL TV
 
 # Year: 2027
+
+#EXTM3U 
+
+#EXTINF:-1 tvg-chno="1" tvg-id="btvhd" tvg-logo="https://cdn.jsdelivr.net/gh/television-app/TeleVision-Assets@main/BTV.webp" group-title="Bangla",BTV.HD
+https://nkafmbewiff.gpcdn.net/tile_2/master.m3u8
