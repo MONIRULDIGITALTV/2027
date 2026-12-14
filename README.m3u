@@ -12,6 +12,8 @@ MONIRUL DIGITAL TV
 https://nkafmbewiff.gpcdn.net/tile_2/master.m3u8
 
 #EXTINF:-1 tvg-chno="2" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/1/15/BTV_News_Logo.svg/1280px-BTV_News_Logo.svg.png" group-title="BANGLADESH",BTV  NEWS
+https://bd-tv.sm-monirul-islam-rs.workers.dev/btv_news/index.m3u8
+http://bosstv.click:8080/live/18012689/77561563/132005.m3u8
 http://dvltv.cc:80/play/AT-ruBmlFcRuXP66cWyYYAw5A2Td9Hgih8sNaLAqdEQ/ts
 
 #EXTINF:-1 tvg-chno="3" tvg-id="7c5fee98-96e2-43df-95f4-ae8ded8e9efe" tvg-name="BTV .CHATTOGRAM tvg-logo="https://s3.aynaott.com/storage/20e835171a2d078ca6c678fc95bd4bbd" group-title="Bangla", BTV CHATTOGRAM
