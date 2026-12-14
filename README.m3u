@@ -89,12 +89,12 @@ https://tvsen6.aynaott.com/LeUAsthsyhhsrerytik/index.m3u8
 #EXTINF:-1 tvg-chno="22" tvg-logo="https://cdn.jsdelivr.net/gh/television-app/TeleVision-Assets@main/Mohona%20TV.webp" group-title="SM_IPTV",MOHONA TV HD
 https://tvsen6.aynaott.com/tnuxfnunffynyunudn/index.m3u8
 
-#EXTINF:-1 tvg-chno="24" tvg-logo="https://cdn.jsdelivr.net/gh/television-app/TeleVision-Assets@main/Nexus%20Television.webp" group-title="SM_IPTV",NEXUS TV
+#EXTINF:-1 tvg-chno="23" tvg-logo="https://cdn.jsdelivr.net/gh/television-app/TeleVision-Assets@main/Nexus%20Television.webp" group-title="SM_IPTV",NEXUS TV
 https://tvsen6.aynaott.com/xdfhdjhfjjxxdxfjfgj/index.m3u8
 https://stream.ottplus.live/live/nexus_tv_abr/index.m3u8
 
-#EXTINF:-1 tvg-chno="24" tvg-logo="https://i.ibb.co.com/KzpmMFGb/IMG-9cde0aba-a947-45b6-9175-d3e71dcb5e35.jpg" group-title="BANGLADESH",MATRIBUHMI TV
-https://live.playmax.live/matribhumi/index.m3u8
+#EXTINF:-1 tvg-chno="24" tvg-logo="https://cdn.jsdelivr.net/gh/television-app/TeleVision-Assets@main/Rajdhani.webp" group-title="SM_IPTV",RAJDHANI .TV.HD
+https://stream.shariarsuvo.com/hls5/rajdhanicable.m3u8
 
 #EXTINF:-1 tvg-chno="25" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/T_Sports_logo.svg/500px-T_Sports_logo.svg.png" group-title="T.Sports",T.SPORTS HD
 http://103.114.11.37:8081/T-Sports-FHD/index.m3u8?token=sbox
