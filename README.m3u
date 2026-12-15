@@ -261,7 +261,7 @@ https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxI
 #EXTINF:-1 tvg-chno="66" tvg-id="amarbangla.bd" tvg-name="Amar Bangla Ind" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/amar-bangla.png" channel-id="amarbangla.bd" tvg-country="BD" tvg-language="ben" group-title="Review",Amar Bangla Ind
 http://103.172.152.218:8086/0.ts
 
-#EXTINF:-1 tvg-,chno="67"tvg-id NATGEO HD
+#EXTINF:-1 tvg-chno="23",NATEGO HD
 https://tvsen6.aynaott.com/natgeo/index.m3u8
 
 #EXTINF:-1 tvg-chno="68" tvg-name="Discovery Channel" tvg-logo="https://otapp.store/uploads/tv_image/sm/discovery-channel-bengali.png" group-title="SM_IPTV",Discovery Channel
