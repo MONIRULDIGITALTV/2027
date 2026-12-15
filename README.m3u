@@ -16,7 +16,7 @@ https://bd-tv.sm-monirul-islam-rs.workers.dev/btv_news/index.m3u8
 http://bosstv.click:8080/live/18012689/77561563/132005.m3u8
 http://dvltv.cc:80/play/AT-ruBmlFcRuXP66cWyYYAw5A2Td9Hgih8sNaLAqdEQ/ts
 
-#EXTINF:-1 tvg-chno="3" tvg-id="7c5fee98-96e2-43df-95f4-ae8ded8e9efe" tvg-name="BTV .CHATTOGRAM tvg-logo="https://i.ibb.co.com/LzyLCJzv/file-0000000074708246a9ca9e70f202b178.png" group-title="Bangla", BTV CHATTOGRAM
+#EXTINF:-1 tvg-chno="3" tvg-id="7c5fee98-96e2-43df-95f4-ae8ded8e9efe" tvg-name="BTV .CHATTOGRAM tvg-logo="https://res.cloudinary.com/jw51ygop/image/upload/f_auto,q_auto/1000009681" group-title="Bangla", BTV CHATTOGRAM
 https://tvsen6.aynaott.com/TjGR1cgnhxfhxfgnfgnj/index.m3u8
 
 #EXTINF:-1 xui-id="24589" tvg-id="ATNBANG" tvg-name="ATN BANGLA HD" tvg-logo="https://i.ibb.co.com/RG7615fF/file-00000000f03482079f59a65d3284af7b.png" tvg-chno="4" group-title="BD | Bangla",ATN BANGLA HD
