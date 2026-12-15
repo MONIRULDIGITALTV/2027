@@ -8,57 +8,56 @@ MONIRUL DIGITAL TV
 👑 Admin: MONIRUL ISLAM
 
 
-#EXTINF:-1 tvg-chno="1" tvg-id="btvhd" tvg-logo="https://cdn.jsdelivr.net/gh/television-app/TeleVision-Assets@main/BTV.webp" group-title="Bangla", BANGLADESH TELEVISION HD
+#EXTINF:-1 tvg-chno="1" tvg-id="btvhd" tvg-logo="https://i.ibb.co.com/fG29nkN3/file-00000000779882078e9c8b387842db3b.png" group-title="Bangla", BANGLADESH TELEVISION HD
 https://nkafmbewiff.gpcdn.net/tile_2/master.m3u8
 
-#EXTINF:-1 tvg-chno="2" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/1/15/BTV_News_Logo.svg/1280px-BTV_News_Logo.svg.png" group-title="BANGLADESH",BTV  NEWS
+#EXTINF:-1 tvg-chno="2" tvg-logo="https://i.ibb.co.com/zhDfXv46/file-00000000e50c8211ace8b87c5764b8f0.png" group-title="Bangla",BTV  NEWS
 https://bd-tv.sm-monirul-islam-rs.workers.dev/btv_news/index.m3u8
 http://bosstv.click:8080/live/18012689/77561563/132005.m3u8
 http://dvltv.cc:80/play/AT-ruBmlFcRuXP66cWyYYAw5A2Td9Hgih8sNaLAqdEQ/ts
 
-#EXTINF:-1 tvg-chno="3" tvg-id="7c5fee98-96e2-43df-95f4-ae8ded8e9efe" tvg-name="BTV .CHATTOGRAM tvg-logo="https://s3.aynaott.com/storage/20e835171a2d078ca6c678fc95bd4bbd" group-title="Bangla", BTV CHATTOGRAM
+#EXTINF:-1 tvg-chno="3" tvg-id="7c5fee98-96e2-43df-95f4-ae8ded8e9efe" tvg-name="BTV .CHATTOGRAM tvg-logo="https://i.ibb.co.com/TD0ys7CC/file-00000000992c82078a1dcd69a7545330.png" group-title="Bangla", BTV CHATTOGRAM
 https://tvsen6.aynaott.com/TjGR1cgnhxfhxfgnfgnj/index.m3u8
 
-
-#EXTINF:-1 xui-id="24589" tvg-id="ATNBANG" tvg-name="ATN BANGLA HD" tvg-logo="https://i.postimg.cc/kX5W3FKd/ATN-Bangla.png" tvg-chno="4" group-title="BD | Bangla",ATN BANGLA HD
+#EXTINF:-1 xui-id="24589" tvg-id="ATNBANG" tvg-name="ATN BANGLA HD" tvg-logo="https://i.ibb.co.com/RG7615fF/file-00000000f03482079f59a65d3284af7b.png" tvg-chno="4" group-title="BD | Bangla",ATN BANGLA HD
 https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/atnbd-8-org.stream/playlist.m3u8
 http://dvltv.cc:80/play/AT-ruBmlFcRuXP66cWyYYPjoroMn9paoldoDnRNmlUI/ts
 
-#EXTINF:-1 xui-id="363" tvg-id="CHANI" tvg-name="CHANNEL I HD" tvg-logo="https://i.postimg.cc/4NFVJ7Qs/Channel-i.jpg" tvg-chno="5" group-title="BD | Bangla",CHANNEL I HD
+#EXTINF:-1 xui-id="363" tvg-id="CHANI" tvg-name="CHANNEL I HD" tvg-logo="https://i.ibb.co.com/Ngck0454/file-000000000704821187a41f0543bf4c24.png" tvg-chno="5" group-title="BD | Bangla",CHANNEL I HD
 https://tvsen6.aynaott.com/FNHpYdrthsdrthshhh/index.m3u8
 http://dvltv.cc:80/play/AT-ruBmlFcRuXP66cWyYYPx0a7COMp6KNo506NFOIAQ/ts
 
-#EXTINF:-1 tvg-chno="6" tvg-id="b3f0df76-15ba-4ede-a7de-bbaaf23a630e" tvg-name="EKUSHEY TV HD" tvg-logo="https://s3.aynaott.com/storage/d805cf57543080b49de8a2621cd54da4" group-title="Channels",EKUSHEY TV HD
+#EXTINF:-1 tvg-chno="6" tvg-id="b3f0df76-15ba-4ede-a7de-bbaaf23a630e" tvg-name="EKUSHEY TV HD" tvg-logo="https://i.ibb.co.com/xK19kzX3/file-0000000074fc82119edc7206a2f3c195.png" group-title="Channels",EKUSHEY TV HD
 https://tvsen6.aynaott.com/y4mEVZNAbxfgjfj/index.m3u8
 http://dvltv.cc:80/play/AT-ruBmlFcRuXP66cWyYYLId1tTzYZvvzKmCNLxCosw/ts
 
-#EXTINF:-1 tvg-chno="7" tvg-id="1a2c8ec3-61d5-4355-80e2-fc3c9b178a0d" tvg-name="NTV HD" tvg-logo="https://s3.aynaott.com/storage/73c39182782a201338070c2f4429e449" group-title="Recorded TV",NTV HD
+#EXTINF:-1 tvg-chno="7" tvg-id="1a2c8ec3-61d5-4355-80e2-fc3c9b178a0d" tvg-name="NTV HD" tvg-logo="https://i.ibb.co.com/2Y3dm0wb/file-000000003bc882118b68349405a612ee.png" group-title="Recorded TV",NTV HD
 https://tvsen5.aynaott.com/xV4jEfdbtundrhurntd/index.m3u8
 http://dvltv.cc:80/play/AT-ruBmlFcRuXP66cWyYYBXi3pdzTXP9gMEj1xeoRss/ts
 
-#EXTINF:-1 tvg-chno="8" tvg-id="70e97db9-5a9e-4642-874e-af3d30ba9925" tvg-name="RTV" tvg-logo="https://s3.aynaott.com/storage/fd634ca672c8294f109225ca42d20991" group-title="Recorded TV",RTV HD
+#EXTINF:-1 tvg-chno="8" tvg-id="70e97db9-5a9e-4642-874e-af3d30ba9925" tvg-name="RTV" tvg-logo="https://i.ibb.co.com/JWYV8044/file-0000000010008211a89ff471298ecf86.png" group-title="Recorded TV",RTV HD
 https://tvsen5.aynaott.com/drtnsxursudrttnmnmftjtjk/index.m3u8
 https://j6nfugukcl.gpcdn.net/tile_6/master.m3u8
 http://dvltv.cc:80/play/AT-ruBmlFcRuXP66cWyYYE23u_lUTSpSGzfaNPN2y24/ts
 
-#EXTINF:-1 tvg-chno="9" tvg-name="boishakhitv" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0uWrO_3qX3hj7I2kpPiVhKpuASKJ_u5PxDTq5VoRAuQ&s" group-title="All-In-One~ENT🧩",BOISHAKI TV HD
+#EXTINF:-1 tvg-chno="9" tvg-name="boishakhitv" tvg-logo="https://i.ibb.co.com/1YY1Hd97/file-0000000049208210b5017a01da73257c.png" group-title="All-In-One~ENT🧩",BOISHAKI TV HD
 https://tvsen6.aynaott.com/cvnhkyoetRtWZM57/index.m3u8
 http://dvltv.cc:80/play/AT-ruBmlFcRuXP66cWyYYIJD-pQu03kxI8256L80P8o/ts
 
-#EXTINF:-1 tvg-chno="10" tvg-logo="https://tstatic.akash-go.com/cms-ui/images/custom-content/1781163068414.png" group-title="News",CHANNEL 1
+#EXTINF:-1 tvg-chno="10" tvg-logo="https://i.ibb.co.com/V0bCynnT/file-0000000043d88210932a893a8142929e.png" group-title="News",CHANNEL 1
 https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channel1bd.stream/playlist.m3u8
 http://103.238.115.159:8080/onebd/video.m3u8?token=ZIBOPLAYVS
 
-#EXTINF:-1 tvg-chno="11" tvg-logo="https://otapp.store/uploads/tv_image/sm/desh-tv.png" group-title="SM_IPTV",DESH TV HD
+#EXTINF:-1 tvg-chno="11" tvg-logo="https://i.ibb.co.com/YBRt2V7c/file-0000000074048210b53ce6faf76e4df1.png" group-title="SM_IPTV",DESH TV HD
 https://tvsen6.aynaott.com/ryFkXfhmcgjfhfhfnf/index.m3u8
 
-#EXTINF:-1 tvg-chno="12" tvg-logo="https://i.imgur.com/bahWhBG.png" group-title="BANGLADESH",MY TV HD
+#EXTINF:-1 tvg-chno="12" tvg-logo="https://i.ibb.co.com/K8HHc3p/file-00000000954c8210837f94eb8a63c02f.png" group-title="BANGLADESH",MY TV HD
 https://tvsen6.aynaott.com/XMpHxfjhxdhxjh/index.m3u8
 
- #EXTINF:-1 xui-id="362" tvg-id="ATNEWS" tvg-name="ATN NEWS HD" tvg-logo="https://i.postimg.cc/c4JfyMwS/ATN-NEWS.png" tvg-chno="13" group-title="BD | News",ATN NEWS HD
-https://tvsen6.aynaott.com/da6WMXAksrtyhsysry/index.m3u8
+#EXTINF:-1 xui-id="362" tvg-id="ATNEWS" tvg-name="ATN NEWS HD" tvg-logo="https://i.ibb.co.com/XxCrxdMX/file-00000000cce08210aa69d804593fb7eb.png" tvg-chno="13" group-title="BD | News",ATN NEWS HD
+.https://tvsen6.aynaott.com/da6WMXAksrtyhsysry/index.m3u8
 
-#EXTINF:-1 tvg-chno="14" tvg-id="21e75798-3b6a-4214-9d93-b3fecaa4e700" tvg-name="Bangla Vision" tvg-logo="https://s3.aynaott.com/storage/e86c14566b4d5b6dd68ac37dce4f6043" group-title="Recorded TV",BANGLA VISION HD
+#EXTINF:-1 tvg-chno="14" tvg-id="21e75798-3b6a-4214-9d93-b3fecaa4e700" tvg-name="Bangla Vision" tvg-logo="https://i.ibb.co.com/TB2C3hrC/file-0000000054f481f4925856eeffa5a587.png" group-title="Recorded TV",BANGLA VISION HD
 https://tvsen5.aynaott.com/tgUzrtunsdrhnsn/index.m3u8
 
 #EXTINF:-1 tvg-chno="15" tvg-logo="https://otapp.store/uploads/tv_image/sm/bijoy-tv.png" group-title="SM_IPTV",BIJOY TV HD
