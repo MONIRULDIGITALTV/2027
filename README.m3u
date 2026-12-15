@@ -89,8 +89,8 @@ https://tvsen6.aynaott.com/LeUAsthsyhhsrerytik/index.m3u8
 #EXTINF:-1 tvg-chno="22" tvg-logo="https://cdn.jsdelivr.net/gh/television-app/TeleVision-Assets@main/Mohona%20TV.webp" group-title="SM_IPTV",MOHONA TV HD
 https://tvsen6.aynaott.com/tnuxfnunffynyunudn/index.m3u8
 
-#EXTINF:-1 tvg-chno="23" tvg-logo="https://cdn.jsdelivr.net/gh/television-app/TeleVision-Assets@main/Rajdhani.webp" group-title="SM_IPTV",RAJDHANI TV HD
-https://stream.shariarsuvo.com/hls5/rajdhanicable.m3u8
+#EXTINF:-1 tvg-chno="23",JAGORONI TV
+https://live.jagoroni.tv/stream/index.m3u8
 
 #EXTINF:-1 tvg-chno="24" tvg-logo="https://cdn.jsdelivr.net/gh/television-app/TeleVision-Assets@main/Nexus%20Television.webp" group-title="SM_IPTV",NEXUS TV
 https://tvsen6.aynaott.com/xdfhdjhfjjxxdxfjfgj/index.m3u8
@@ -230,26 +230,27 @@ https://live.playmax.live/matribhumi/index.m3u8
 #EXTINF:-1 tvg-chno="56" tvg-name="Movie Bangla" tvg-logo="https://github.com/sonamul4545/Channel_logo-s/blob/main/Movie%20Bangla.jpg?raw=true" group-title="Bangla🇧🇩",Movie Bangla
 http://alvetv.com/moviebanglatv/8080/index.m3u8
 
-#EXTINF:-1 tvg-chno="57" tvg-logo="" tvg-name="GOLDEN TELEVISION" group-title="All-In-One~ENT🧩",GOLDEN TELEVISION
+#EXTINF:-1 tvg-chno="57" tvg-logo="https://cdn.jsdelivr.net/gh/television-app/TeleVision-Assets@main/Rajdhani.webp" group-title="SM_IPTV",RAJDHANI TV HD
+https://stream.shariarsuvo.com/hls5/rajdhanicable.m3u8
+
+
+#EXTINF:-1 tvg-chno="58" tvg-logo="" tvg-name="GOLDEN TELEVISION" group-title="All-In-One~ENT🧩",GOLDEN TELEVISION
 https://dish.porosh.com.bd/hls/gtv.m3u8
 
-#EXTINF:-1 tvg-chno="58" tvg-id="AakaashAath.in@SD" tvg-name="Aakaash Aath" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/aakaash-aath.png" channel-id="AakaashAath.in@SD" tvg-country="IN" tvg-language="ben" group-title="Review",Aakaash Aath
+#EXTINF:-1 tvg-chno="59" tvg-id="AakaashAath.in@SD" tvg-name="Aakaash Aath" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/aakaash-aath.png" channel-id="AakaashAath.in@SD" tvg-country="IN" tvg-language="ben" group-title="Review",Aakaash Aath
 https://cdn.pishow.tv/ott/live/969/master.m3u8
 
-#EXTINF:-1 tvg-chno="59" tvg-id="141" tvg-name="SRK TV" tvg-logo="https://cdn.jsdelivr.net/gh/television-app/TeleVision-Assets@main/SRK.webp?raw=true" group-title="Entertainment",SRK TV
+#EXTINF:-1 tvg-chno="60" tvg-id="141" tvg-name="SRK TV" tvg-logo="https://cdn.jsdelivr.net/gh/television-app/TeleVision-Assets@main/SRK.webp?raw=true" group-title="Entertainment",SRK TV
 https://srknowapp.ncare.live/srktvhlswodrm/srktv.stream/playlist.m3u8
 
-#EXTINF:-1 tvg-chno="60" tvg-name="SANANDA TV" tvg-logo="" group-title="Entertainment",SANANDA TV (Jago BD)
+#EXTINF:-1 tvg-chno="61" tvg-name="SANANDA TV" tvg-logo="" group-title="Entertainment",SANANDA TV (Jago BD)
 https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/sanandatv.stream/tracks-v1a1/mono.m3u8
 
-#EXTINF:-1 tvg-chno="61" tvg-name="SANANDA TV" tvg-logo="" group-title="Entertainment",SANANDA TV
+#EXTINF:-1 tvg-chno="62" tvg-name="SANANDA TV" tvg-logo="" group-title="Entertainment",SANANDA TV
 http://live-stream.amarbanglatv.in:8080/hls/sanandatv/index.m3u8
 
-#EXTINF:-1 tvg-chno="62" tvg-name="TEN PRIME" tvg-logo="" group-title="All-In-One~ENT🧩",TEN PRIME
+#EXTINF:-1 tvg-chno="63" tvg-name="TEN PRIME" tvg-logo="" group-title="All-In-One~ENT🧩",TEN PRIME
 https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/primetv.stream/tracks-v1a1/mono.m3u8
-
-#EXTINF:-1 tvg-id="BanglarKontho24.bd@SD" tvg-name="Banglar Kontho 24" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/banglar-kontho.png" tvg-chno="63" channel-id="BanglarKontho24.bd@SD" tvg-country="BD" tvg-language="ben" group-title="Bangladesh",Banglar Kontho 24
-https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/banglarkontho.stream/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 tvg-chno="64" tvg-id="AmarBanglaDigital.in" tvg-name="Amar Bangla Digital" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/amar-bangla-digital.png" channel-id="AmarBanglaDigital.in" tvg-country="IN" tvg-language="ben" group-title="Indian Bangla",Amar Bangla Digital
 http://115.187.41.216:8080/hls/amardigital/index.m3u8
@@ -260,8 +261,8 @@ https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxI
 #EXTINF:-1 tvg-chno="66" tvg-id="amarbangla.bd" tvg-name="Amar Bangla Ind" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/amar-bangla.png" channel-id="amarbangla.bd" tvg-country="BD" tvg-language="ben" group-title="Review",Amar Bangla Ind
 http://103.172.152.218:8086/0.ts
 
-#EXTINF:-1 tvg-chno="67",CB 24
-https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/cb24.stream/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-,chno="67"tvg-id NATGEO HD
+https://tvsen6.aynaott.com/natgeo/index.m3u8
 
 #EXTINF:-1 tvg-chno="68" tvg-name="Discovery Channel" tvg-logo="https://otapp.store/uploads/tv_image/sm/discovery-channel-bengali.png" group-title="SM_IPTV",Discovery Channel
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)
