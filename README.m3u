@@ -89,8 +89,9 @@ https://tvsen6.aynaott.com/LeUAsthsyhhsrerytik/index.m3u8
 #EXTINF:-1 tvg-chno="22" tvg-logo="https://cdn.jsdelivr.net/gh/television-app/TeleVision-Assets@main/Mohona%20TV.webp" group-title="SM_IPTV",MOHONA TV HD
 https://tvsen6.aynaott.com/tnuxfnunffynyunudn/index.m3u8
 
-#EXTINF:-1 tvg-chno="23",JAGORONI TV
-https://live.jagoroni.tv/stream/index.m3u8
+#EXTINF:-1 tvg-chno="23" tvg-logo="https://raw.githubusercontent.com/AsimDipto/Logo-box/refs/heads/main/Bangladesh/sangsad-television-bd.png" group-title="BANGLADESH", সংসদ বাংলাদেশ
+https://bd-tv.sm-monirul-islam-rs.workers.dev/btv_shangshad/index.m3u8
+https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/songsodtv-world.stream/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 tvg-chno="24" tvg-logo="https://cdn.jsdelivr.net/gh/television-app/TeleVision-Assets@main/Nexus%20Television.webp" group-title="SM_IPTV",NEXUS TV
 https://tvsen6.aynaott.com/xdfhdjhfjjxxdxfjfgj/index.m3u8
