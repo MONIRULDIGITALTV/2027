@@ -46,9 +46,9 @@ https://tvsen6.aynaott.com/da6WMXAksrtyh/index.m3u8
 https://tvsen5.aynaott.com/tgUzrtunAFgd/index.m3u8
 https://tvsen5.aynaott.com/tgUzpPc9r6xw/index.m3u8
 
-#EXTINF:-1 tvg-chno="15" tvg-logo="https://i.supaimg.com/16485b4c-805d-4d9c-8fd0-419153ff3533/5ac7743d-0008-48ef-a1b8-5ff2186bd3d2.png" group-title="SM_IPTV",BIJOY TV HD
+#EXTINF:-1 tvg-chno="15" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/bijoy-tv.png" group-title="SM_IPTV",BIJOY TV HD
 https://drk6xq0vhn.gpcdn.net/hls/bijoy_tv.m3u8
-https://tvsen6.aynaott.com/N8Xfbsdhsdhsdhb/index.m3u8
+https://tvsen6.aynaott.com/N8XfbsdhsdhAD/index.m3u8
 
 #EXTINF:-1 tvg-chno="16" tvg-id="somoy_tv" tvg-logo="https://i.supaimg.com/16485b4c-805d-4d9c-8fd0-419153ff3533/6e6c1c3a-5096-40e6-b2c9-f048c152ece3.png" group-title="Bangla",SOMOY TV
 https://tvsen6.aynaott.com/4Xcqdofghuighhufge/index.m3u8
