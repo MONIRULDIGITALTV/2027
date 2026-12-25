@@ -36,9 +36,8 @@ http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92
 https://tvsen6.aynaott.com/ryFkXfhmcgjfhfhfnf/index.m3u8
 https://tvsen6.aynaott.com/ryFkXfd1a4CQ7mMdc820/index.m3u8
 
-#EXTINF:-1 tvg-chno="12" tvg-logo="https://i.supaimg.com/16485b4c-805d-4d9c-8fd0-419153ff3533/cef7dd58-e9d9-42b0-a0a5-75ed4fe8c772.png" group-title="BANGLADESH",MY TV HD
-https://tvsen6.aynaott.com/XMpHxfjhxdhxjh/index.m3u8
-https://tvsen6.aynaott.com/XMpHaEf0ANBhv8w6NWR7/index.m3u8?e=1782759193&u=f54c14f5-0c1d-4106-885c-3bcd7626f69f&token=e8e7c85b8e5634c0d9caf3292f553982
+#EXTINF:-1 tvg-chno="12" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/my-tv.png" group-title="BANGLADESH",MY TV HD
+http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/mytv-up-off.stream/index.m3u8
 
 #EXTINF:-1 tvg-chno="13" tvg-id="atn_news" tvg-logo="https://i.supaimg.com/16485b4c-805d-4d9c-8fd0-419153ff3533/775869e6-fc58-4e4d-886f-6043f661caea.png" group-title="Bangla",ATN NEWS HD
 https://tvsen6.aynaott.com/da6WMXAksrtyhsysry/index.m3u8
