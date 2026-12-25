@@ -54,7 +54,7 @@ https://tvsen6.aynaott.com/N8XfbsdhsdhAD/index.m3u8
 https://drk6xq0vhn.gpcdn.net/hls/somoy_tv_720/index.m3u8
 https://tvsen6.aynaott.com/4XcqdofghuAsdsdfS/index.m3u8
 
-#EXTINF:-1 tvg-chno="17" tvg-id="independent_tv" tvg-logo="https://i.supaimg.com/16485b4c-805d-4d9c-8fd0-419153ff3533/aa97688e-670b-45f1-8fff-211eaaa9e98e.png" group-title="Bangla",INDEPENDENT TV
+#EXTINF:-1 tvg-chno="17" tvg-id="independent_tv" tvg-logo="https://cdn.jsdelivr.net/gh/television-app/TeleVision-Assets@main/Independent.webp" group-title="Bangla",INDEPENDENT TV
 https://drk6xq0vhn.gpcdn.net/hls/independent_tv_720/index.m3u8
 
 #EXTINF:-1 tvg-chno="18" tvg-id="maasranga_hd" tvg-logo="https://i.supaimg.com/16485b4c-805d-4d9c-8fd0-419153ff3533/322ddb58-a5ec-450c-ab4d-c3535133f844.png" group-title="Bangla",MAASRANGA HD
