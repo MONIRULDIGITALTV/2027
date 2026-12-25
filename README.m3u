@@ -50,10 +50,9 @@ https://tvsen5.aynaott.com/tgUzpPc9r6xw/index.m3u8
 https://drk6xq0vhn.gpcdn.net/hls/bijoy_tv.m3u8
 https://tvsen6.aynaott.com/N8XfbsdhsdhAD/index.m3u8
 
-#EXTINF:-1 tvg-chno="16" tvg-id="somoy_tv" tvg-logo="https://i.supaimg.com/16485b4c-805d-4d9c-8fd0-419153ff3533/6e6c1c3a-5096-40e6-b2c9-f048c152ece3.png" group-title="Bangla",SOMOY TV
-https://tvsen6.aynaott.com/4Xcqdofghuighhufge/index.m3u8
-https://drk6xq0vhn.gpcdn.net/live/somoy_tv_abr/index.m3u8
-http://103.135.253.32:8080/SOMOY-TV/index.m3u8
+#EXTINF:-1 tvg-chno="16" tvg-id="somoy_tv" tvg-logo="https://cdn.jsdelivr.net/gh/television-app/TeleVision-Assets@main/Somoy%20TV.webp" group-title="Bangla",SOMOY TV
+https://drk6xq0vhn.gpcdn.net/hls/somoy_tv_720/index.m3u8
+https://tvsen6.aynaott.com/4XcqdofghuAsdsdfS/index.m3u8
 
 #EXTINF:-1 tvg-chno="17" tvg-id="independent_tv" tvg-logo="https://i.supaimg.com/16485b4c-805d-4d9c-8fd0-419153ff3533/aa97688e-670b-45f1-8fff-211eaaa9e98e.png" group-title="Bangla",INDEPENDENT TV
 https://drk6xq0vhn.gpcdn.net/hls/independent_tv_720/index.m3u8
