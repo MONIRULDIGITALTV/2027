@@ -62,6 +62,10 @@ http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=independent&sm=.m3u8
 https://tvsen6.aynaott.com/Wef2Vaevlignobggyul/index.m3u8
 
 #EXTINF:-1 tvg-chno="18" tvg-id="maasranga_hd" tvg-logo="https://cdn.jsdelivr.net/gh/television-app/TeleVision-Assets@main/Maasranga.webp" group-title="Bangla",MAASRANGA HD
+#ttp://103.114.11.37:8081/Maasranga/index.m3u8?token=sboxcast
+#http://103.118.76.228/MAASRANGA-TVtest/index.m3u8
+#https://nkafmbewiff.gpcdn.net/tile_4/master.m3u8
+https://mtv.sunplex.live/MAASRANGA/index.m3u8
 
 #EXTINF:-1 tvg-chno="19" tvg-id="channel_24" tvg-logo="https://cdn.jsdelivr.net/gh/television-app/TeleVision-Assets@main/Channel%2024.webp" group-title="Bangla",CHANNEL 24 HD
 https://tvsen6.aynaott.com/ebbynsyhdbxcfgxfgj/index.m3u8
