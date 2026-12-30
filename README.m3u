@@ -2,8 +2,7 @@ HAPPY NEW YEAR: 2027
 ADMIN: MONIRUL ISLAM 🥰 
 
 #EXTM3U
-#EXTINF:-1 tvg-chno="1" tvg-id="BTVNational.bd" tvg-name="BTV National" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/btv-national-2db28e10.png" channel-id="BTVNational.bd" tvg-country="BD" tvg-language="ben" group-title="Bangladesh",BTV National
-#https://drk6xq0vhn.gpcdn.net/hls/btv_720/index.m3u8
+#EXTINF:-1 tvg-chno="1" tvg-id="BTVNational.bd" tvg-name="BTV National" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/btv-national-2db28e10.png" channel-id="BTVNational.bd" tvg-country="BD" tvg-language="ben" group-title="Bangladesh",BTV National HD
 https://nkafmbewiff.gpcdn.net/tile_2/master.m3u8
 https://nkafmbewiff.gpcdn.net/tile_2/master.m3u8
 
