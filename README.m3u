@@ -364,6 +364,16 @@ https://d1rc86nwwc9fag.cloudfront.net/260723/smil:zeebangla.smil/chunklist_b2628
             *CHANNEL NO*:(43)
             
 #EXTINF:-1 tvg-chno="43" tvg-id="Sony-Aath" group-title="Sony Liv | STREAMX" group-logo="https://i.postimg.cc/WztjDJSc/Sony-Liv-(1).jpg" tvg-logo="https://www.sonypicturesnetworks.com/images/logos/SONY%20AATH.png",SONY AATH
+#https://swapnofilx.duckdns.org/api/sonyliv/channel/sonyaath/live.m3u8
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)
+http://cdn.pishow.tv/live/352/master.m3u8
+https://playlist.nocablenetwork.workers.dev/stream/62.ts
+http://27.124.71.27/Sony_Aath/index.m3u8
+https://techandeat.online/sliv/stream.m3u8?id=1000009255|Referer=https://techandeat.online/
+http://live.balajibroadband.com:3500/live/697.m3u8
+#http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/VCQ4ADX96VH4G8PY7URBWRQU/6641/index.m3u8
+https://flussonic.defineatoz.com/sony8/tracks-v1a1/mono.m3u8
+
 
 
             *NAME*: COLORS BANGLA HD*
