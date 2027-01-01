@@ -338,12 +338,7 @@ https://tiger-hub.vercel.app@vodzong.mjunoon.tv:8087/streamtest/SaudiSunnah-141/
             *CHANNEL NO*:(41)
 
 #EXTINF:-1 tvg-chno="41" group-logo="https://i.postimg.cc/mk41wvy1/Jio-TV.jpg" tvg-id="317" group-title="JioTV | Bengali" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Star_Jalsha_HD.png",Star Jalsha HD
-#http://103.17.193.159:5001/live/317.m3u8
-#http://103.135.253.32:8080/STAR-JALSHA-HD/index.m3u8
-#http://103.114.11.37:8081/Star-Jalsha/index.m3u8?token=dsgdfgsdfgasf
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starjalsha.smil/chunklist_b1928000.m3u8
-#https://flussonic.defineatoz.com/StarjalshaHD/tracks-v1a1/mono.m3u8
-https://footfytv.pro/proxy/direct?url=http://livetv.akr4m.com:8080/bdtv/restrem/33.m3u8
 
 
             *NAME*: *ZEE BANGLA HD*
