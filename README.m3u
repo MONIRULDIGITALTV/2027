@@ -120,7 +120,7 @@ https://tvsen5.aynaott.com/tgUzrtunAF/index.m3u8
             
 #EXTINF:-1 tvg-chno="15" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/bijoy-tv.png" group-title="SM_IPTV",BIJOY TV HD
 https://drk6xq0vhn.gpcdn.net/hls/bijoy_tv.m3u8
-https://tvsen6.aynaott.com/N8Xfbsdh7654HFGAD/index.m3u8
+https://tvsen6.anamesdh7654HFGAD/index.m3u8
 
 
             *NAME*: *SOMOY TV*
@@ -337,13 +337,14 @@ https://s1.ideationtec.live/Saudi_Sunnah_HD/Saudi_Sunnah_HD.m3u8
 https://tiger-hub.vercel.app@vodzong.mjunoon.tv:8087/streamtest/SaudiSunnah-141/playlist.m3u8
 
 
-            "name": "BTV national"
-            
+            *NAME*: *STAR JALSHA HD*
+            *CHANNEL NO*:(41)
 
 #EXTINF:-1 tvg-chno="41" group-logo="https://i.postimg.cc/mk41wvy1/Jio-TV.jpg" tvg-id="317" group-title="JioTV | Bengali" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Star_Jalsha_HD.png",Star Jalsha HD
 
 
-            "name": "BTV national"
+            *NAME*: *ZEE BANGLA HD
+            *CHANNEL NO*:(42)
             
 #EXTINF:-1 tvg-chno="42" tvg-id="9504796" tvg-name="Zee Bangla HD" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/dd74c3cd17ff4baca804bce74b811384/version/0" group-title="Entertainment",Zee Bangla HD
 
