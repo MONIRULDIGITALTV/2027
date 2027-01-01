@@ -12,7 +12,7 @@
 
 #EXTM3U
 
-            "nameameame": "BTV national"
+            "Name": "BTV national"
             "Channel No":(1)
             
 #EXTINF:-1 tvg-chno="1" tvg-id="BTVNational.bd" tvg-name="BTV National" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/btv-national-2db28e10.png" channel-id="BTVNational.bd" tvg-country="BD" tvg-language="ben" group-title="Bangladesh",BTV National HD
