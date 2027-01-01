@@ -1,5 +1,5 @@
-NAME",
-  "name": "MONIRUL DIGITAL TV ",
+
+"name": "MONIRUL DIGITAL TV ",
   "developer": "Monirul Islam",
   "address": "Shilaidaha, Kumarkhali, Kushtia, Bangladesh",
   "channels_List": 40,
@@ -112,7 +112,7 @@ https://tvsen6.aynaott.com/da6WMXAks547t/index.m3u8
             *CHANNEL NO*:(14)
             
 #EXTINF:-1 tvg-chno="14" tvg-id="21e75798-3b6a-4214-9d93-b3fecaa4e700" tvg-name="Bangla Vision" tvg-logo="https://cdn.jsdelivr.net/gh/television-app/TeleVision-Assets@main/Banglavision.webp" group-title="Recorded TV",BANGLA VISION HD
-https://tvsen5.aynaott.com/tgUzrtunAFgdFb/index.m3u8
+https://tvsen5.aynaott.com/tgUzrtunAF/index.m3u8
 
 
             *NAME*: *BIJOY TV*
