@@ -13,12 +13,14 @@
 #EXTM3U
 
             "name": "BTV national"
+            "Channel No":(1)
             
 #EXTINF:-1 tvg-chno="1" tvg-id="BTVNational.bd" tvg-name="BTV National" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/btv-national-2db28e10.png" channel-id="BTVNational.bd" tvg-country="BD" tvg-language="ben" group-title="Bangladesh",BTV National HD
 https://nkafmbewiff.gpcdn.net/tile_2/master.m3u8
 https://nkafmbewiff.gpcdn.net/tile_2/master.m3u8
 
              "name": "BTV News"
+             "Channel No";(2)
              
 #EXTINF:-1 tvg-chno="2" tvg-id="BTVNews.bd" tvg-name="BTV News" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/btv-news-ebbebf7ffd6cc8116fbe.png" channel-id="BTVNews.bd" tvg-country="BD" tvg-language="ben" group-title="Bangladesh",BTV News
 http://s3.smmonirul.com/@sm_iptv_bd/btv_news_hd/index.m3u8
@@ -27,18 +29,21 @@ https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF9
 https://bd-tv.sm-monirul-islam-rs.workers.dev/btv_news/index.m3u8
 
             "name": "Btv Ctg"
+            "Channel No":(3)
             
 #EXTINF:-1 tvg-chno="3" tvg-id="7c5fee98-96e2-43df-95f4-ae8ded8e9efe" tvg-name="BTV CTG" tvg-logo="https://s3.aynaott.com/storage/20e835171a2d078ca6c678fc95bd4bbd" group-title="Bangla",বিটিভি চট্টগ্রাম
 https://drk6xq0vhn.gpcdn.net/hls/btv_ctg_720/index.m3u8
 https://tvsen6.aynaott.com/TjGR1cgnhxfhxfgnfgnj/index.m3u8
 
              "name": "Atn Bangla"
+             "Channel No":(4)
              
 #EXTINF:-1 tvg-id="atn_bangla" tvg-chno="4" tvg-logo="https://cdn.jsdelivr.net/gh/television-app/TeleVision-Assets@main/ATN%20Bangla.webp" group-title="Bangla",ATN BANGLA
 #https://statiics.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/atnbd-8-org.stream/tracks-v1a1/mono.m3u8?wmsAuthSign=|Referer=https://www.jagobd.com/
 https://tvsen5.aynaott.com/xftyxmxymGTSB/index.m3u8
 
               "name": "Channel I"
+              "Channel No":(5)
               
 #EXTINF:-1 tvg-chno="5" tvg-id="ChannelI.bd" tvg-name="Channel I" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/channel-i.png" channel-id="ChannelI.bd" tvg-country="BD" tvg-language="ben" group-title="Bangladesh",Channel I
 https://tvsen6.aynaott.com/FNHpYdAfsdrhgAd/index.m3u8
@@ -47,18 +52,21 @@ https://tvsen3.b-cdn.net/qUud8Nxs/index.m3u8
 
 
             "name": "Ekushy Tv"
+            "Channel No":(6)
             
 #EXTINF:-1 tvg-chno="6" tvg-id="EkusheyTV.bd" tvg-name="Ekushey TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/ekushey-tv-d9479035b4.png" channel-id="EkusheyTV.bd" tvg-country="BD" tvg-language="ben" group-title="Bangladesh",Ekushey TV
 https://tvsen6.aynaott.com/y4mEVZNAAEGNU/index.m3u8
 
 
             "name": "N TV"
+            "Channel No":(7)
             
 #EXTINF:-1 tvg-chno="7" tvg-id="1a2c8ec3-61d5-4355-80e2-fc3c9b178a0d" tvg-name="NTV" tvg-logo="https://cdn.jsdelivr.net/gh/television-app/TeleVision-Assets@main/NTV.webp?raw=true" group-title="Recorded TV",NTV
 https://tvsen5.aynaott.com/xV4jEfdbtundrd/index.m3u8
 
 
             "name": "R TV"
+            "Channel No":(8)
             
 #EXTINF:-1 tvg-chno="8" tvg-id="RTV.bd" tvg-name="RTV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/rtv.png" channel-id="RTV.bd" tvg-country="BD" tvg-language="ben" group-title="Bangladesh",RTV
 https://tvsen5.aynaott.com/drtnsxursudrttnmnmftjtjk/index.m3u8
@@ -67,12 +75,14 @@ https://j6nfugukcl.gpcdn.net/tile_6/master.m3u8
 
 
             "name": "Boishakhi Tv"
+            "Channel No":(9)
             
 #EXTINF:-1 tvg-chno="9" tvg-id="BoishakhiTV.bd" tvg-name="Boishakhi TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/boishakhi-tv.png" channel-id="BoishakhiTV.bd" tvg-country="BD" tvg-language="ben" group-title="Bangladesh",Boishakhi TV
 https://tvsen6.aynaott.com/AfafgAdoetRtWZ/index.m3u8
 
 
             "name": "Channel 1"
+            "Channel No":(10)
             
 #EXTINF:-1 tvg-chno="10" tvg-id="Channel1.bd" tvg-name="Channel 1" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/channel-1.png" channel-id="Channel1.bd" tvg-country="BD" tvg-language="ben" group-title="Bangladesh",Channel 1
 https://drk6xq0vhn.gpcdn.net/hls/channel_1_hd_720/index.m3u8
