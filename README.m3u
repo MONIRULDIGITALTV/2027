@@ -52,13 +52,13 @@ https://tvsen3.b-cdn.net/qUud8Nxs/index.m3u8
 https://tvsen6.aynaott.com/y4mEVZNAAEGNU/index.m3u8
 
 
-            "name": "BTV national"
+            "name": "N TV"
             
 #EXTINF:-1 tvg-chno="7" tvg-id="1a2c8ec3-61d5-4355-80e2-fc3c9b178a0d" tvg-name="NTV" tvg-logo="https://cdn.jsdelivr.net/gh/television-app/TeleVision-Assets@main/NTV.webp?raw=true" group-title="Recorded TV",NTV
 https://tvsen5.aynaott.com/xV4jEfdbtundrd/index.m3u8
 
 
-            "name": "BTV national"
+            "name": "R TV"
             
 #EXTINF:-1 tvg-chno="8" tvg-id="RTV.bd" tvg-name="RTV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/rtv.png" channel-id="RTV.bd" tvg-country="BD" tvg-language="ben" group-title="Bangladesh",RTV
 https://tvsen5.aynaott.com/drtnsxursudrttnmnmftjtjk/index.m3u8
@@ -66,13 +66,13 @@ https://j6nfugukcl.gpcdn.net/tile_6/master.m3u8
 https://j6nfugukcl.gpcdn.net/tile_6/master.m3u8
 
 
-            "name": "BTV national"
+            "name": "Boishakhi Tv"
             
 #EXTINF:-1 tvg-chno="9" tvg-id="BoishakhiTV.bd" tvg-name="Boishakhi TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/boishakhi-tv.png" channel-id="BoishakhiTV.bd" tvg-country="BD" tvg-language="ben" group-title="Bangladesh",Boishakhi TV
 https://tvsen6.aynaott.com/AfafgAdoetRtWZ/index.m3u8
 
 
-            "name": "BTV national"
+            "name": "Channel 1"
             
 #EXTINF:-1 tvg-chno="10" tvg-id="Channel1.bd" tvg-name="Channel 1" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/channel-1.png" channel-id="Channel1.bd" tvg-country="BD" tvg-language="ben" group-title="Bangladesh",Channel 1
 https://drk6xq0vhn.gpcdn.net/hls/channel_1_hd_720/index.m3u8
