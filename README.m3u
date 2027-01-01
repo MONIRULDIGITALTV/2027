@@ -20,7 +20,7 @@ https://nkafmbewiff.gpcdn.net/tile_2/master.m3u8
 https://nkafmbewiff.gpcdn.net/tile_2/master.m3u8
 
              "Name": "BTV News"
-             "Channel No";(2)
+             "Channel No":(2)
              
 #EXTINF:-1 tvg-chno="2" tvg-id="BTVNews.bd" tvg-name="BTV News" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/btv-news-ebbebf7ffd6cc8116fbe.png" channel-id="BTVNews.bd" tvg-country="BD" tvg-language="ben" group-title="Bangladesh",BTV News
 http://s3.smmonirul.com/@sm_iptv_bd/btv_news_hd/index.m3u8
@@ -207,7 +207,8 @@ https://tvsen6.aynaott.com/tnuxfnunffynyunudn/index.m3u8
 https://drk6xq0vhn.gpcdn.net/hls/nexus_tv.m3u8
 
 
-            "name": "BTV national"
+            "Name": "T Sports"
+            "Channel No":(25)
             
 #EXTINF:-1 tvg-chno="25" tvg-logo="" group-title="T.Sports",T SPORTS HD
 https://spchown.bondsplive.site/441109/logosp.webp?&e=.m3u8
@@ -215,14 +216,16 @@ https://tvsen5.aynaott.com/Tndtrtnudrnurtmu/index.m3u8
 http://103.209.196.22:84/feed1001/index.m3u8
 
 
-            "name": "BTV national"
+            "Name": "G Tv"
+            "Channel No":(26)
             
 #EXTINF:-1 tvg-ctvg-chno"26" tvg-id="gtv" tvg-logo="" group-title="Bangla",GTV HD
 https://app.ncare.live/live-orgin/gazibdz.stream/live-orgin/gazibdz.stream/chunks.m3u8
 https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/gazibdz.stream/tracks-v1a1/mono.m3u8
 
 
-            "name": "BTV national"
+            "Name": "Ekattor Tv"
+            "Channel No":(27)
             
 #EXTINF:-1 tvg-chno="27" tvg-id="ekattor_tv" tvg-logo="" group-title="Bangla",EKATTOR TV HD
 #https://nkafmbewiff.gpcdn.net/tile_1/master.m3u8
@@ -230,21 +233,24 @@ https://tvsen6.aynaott.com/EWDrV5QskaARBN/index.m3u8
 https://nkafmbewiff.gpcdn.net/tile_1/master.m3u8
 
 
-            "name": "BTV national"
+            "Name": "Asian Tv"
+            "Channel No":(28)
             
 #EXTINF:-1 tvg-chno="28" tvg-id="asiah_tv" tvg-logo="" group-title="Bangla",ASIAN TV HD
 https://tvsen6.aynaott.com/pKb5kxftjhdfhAf/index.m3u8
 https://drk6xq0vhn.gpcdn.net/hls/asian_tv.m3u8
 
 
-            "name": "BTV national"
+            "Name": "SA Tv"
+            "Channel No":(29)
             
 #EXTINF:-1 tvg-chno="29" tvg-id="d07563b0-7580-4cbd-a7c9-e67535c0164a" tvg-name="SA TV" tvg-logo="" group-title="Channels",SA TV HD
 https://tvsen6.aynaott.com/rELXJLYUFGULIKkgytni/index.m3u8
 https://nkafmbewiff.gpcdn.net/tile_3/master.m3u8
 
 
-            "name": "BTV national"
+            "Name": "Nagorik Tv"
+            "Channel No":(30)
             
 #EXTINF:-1 tvg-chno="30" tvg-id="nagorik" tvg-logo="" group-title="Bangla",NAGORIK TV 
 https://drk6xq0vhn.gpcdn.net/hls/nagorik_tv_hd_720/index.m3u8
