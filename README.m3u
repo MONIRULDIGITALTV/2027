@@ -134,7 +134,8 @@ https://tvsen6.aynaott.com/N8Xfbsdh7654HFGAD/index.m3u8
 https://tvsen6.aynaott.com/4XcqdofghBNG/index.m3u8
 
 
-            "name": 
+            "name": "Independent Tv"
+            "Channel No":(17)
             
 #EXTINF:-1 tvg-chno="17" tvg-id="independent_tv" tvg-logo="https://cdn.jsdelivr.net/gh/television-app/TeleVision-Assets@main/Independent.webp" group-title="Bangla",INDEPENDENT TV
 https://drk6xq0vhn.gpcdn.net/hls/independent_tv.m3u8
@@ -142,7 +143,8 @@ http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=independent&sm=.m3u8
 https://tvsen6.aynaott.com/Wef2Vaevlignobggyul/index.m3u8
 
 
-            "name": 
+            "name": "Maasranga Tv"
+            "Channel No":(18)
             
 #EXTINF:-1 tvg-chno="18" tvg-id="maasranga_hd" tvg-logo="https://cdn.jsdelivr.net/gh/television-app/TeleVision-Assets@main/Maasranga.webp" group-title="Bangla",MAASRANGA HD
 #http://103.114.11.37:8081/Maasranga/index.m3u8?token=sboxcast
@@ -151,7 +153,8 @@ https://tvsen6.aynaott.com/Wef2Vaevlignobggyul/index.m3u8
 https://mtv.sunplex.live/MAASRANGA/index.m3u8
 
 
-            "name": 
+            "name": "Channel 24"
+            "Channel No":(19)
             
 #EXTINF:-1 tvg-chno="19" tvg-id="channel_24" tvg-logo="https://cdn.jsdelivr.net/gh/television-app/TeleVision-Assets@main/Channel%2024.webp" group-title="Bangla",CHANNEL 24 HD
 https://tvsen6.aynaott.com/ebbynsyhdbxc/index.m3u8
@@ -162,7 +165,8 @@ https://statiics.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF9
 https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channel24-sg-e8e.stream/tracks-v1a1/mono.m3u8
 
 
-            "name": 
+            "name": "Channel 9"
+            "Channel No":(20)
             
 #EXTINF:-1 tvg-chno="20" tvg-id="channel_9"tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/f/ff/Channel9_bd.svg/500px-Channel9_bd.svg.png" group-title="Bangla",CHANNEL 9 HD
 #https://tvsen6.aynaott.com/kajlsd57jnzxyo/index.m3u8
