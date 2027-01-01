@@ -390,6 +390,13 @@ https://live-bangla.akamaized.net/liveabr/pub-iobanglakp3sff/live_720p/chunks.m3
             *CHANNEL NO*: (46)
             
 #EXTINF:-1 tvg-chno="46" tvg-id="194388" tvg-language="Bengali" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Sun_Bangla.png" group-title="Bangla",SUN.BANGLA
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)
+http://cdn.pishow.tv/live/1478/master.m3u8
+#http://27.124.71.27/Sun_Bangla/index.m3u8
+#http://bosstv.click:8080/live/18012689/77561563/131985.m3u8
+#http://103.135.253.32:8080/SUN-BANGLA/index.m3u8
+#http://103.185.24.134:3001/SUN-BANGLA-HD/index.m3u8
+https://livestream7.sunnxt.com/bf76ee92dd01473bb2eb57d137294484/SunBanglaB_IN_index.mpd
 
 
             *NAME*: *JALSHA MOVIES HD*
