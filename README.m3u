@@ -1,5 +1,14 @@
-httpsssEAR: 2027
-ADMIN: MONIRUL ISLAM 🥰 
+
+{"status": "success",
+  "name": "MONIRUL DIGITAL TV Auto Update",
+  "developer": "Monirul Islam",
+  "address": "Shilaidaha, Kumarkhali, Kushtia, Bangladesh",
+  "channels_List": 40,
+  "last_update":Date:"2027-01-01",
+  "last_update":time:"1:50p.m
+  "response":
+{ "message": "Channel list updated successfully"}
+
 
 #EXTM3U
 #EXTINF:-1 tvg-chno="1" tvg-id="BTVNational.bd" tvg-name="BTV National" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/btv-national-2db28e10.png" channel-id="BTVNational.bd" tvg-country="BD" tvg-language="ben" group-title="Bangladesh",BTV National HD
