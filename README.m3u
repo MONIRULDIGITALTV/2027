@@ -104,21 +104,21 @@ https://tvsen6.aynaott.com/ryFkXfhmSFDfggA/index.m3u8
 https://tvsen6.aynaott.com/XMpHxfjAShSDg/index.m3u8
 
 
-            "name": "Atn News"
+            "Name": "Atn News"
             "Channel No":(13)
             
 #EXTINF:-1 tvg-chno="13" tvg-id="atn_news" tvg-logo="https://cdn.jsdelivr.net/gh/television-app/TeleVision-Assets@main/ATN%20News.webp" group-title="Bangla",ATN NEWS HD
 https://tvsen6.aynaott.com/da6WMXAks547t/index.m3u8
 
 
-            "name": "Bangla Vision"
+            "Name": "Bangla Vision"
             "Channel No":(14)
             
 #EXTINF:-1 tvg-chno="14" tvg-id="21e75798-3b6a-4214-9d93-b3fecaa4e700" tvg-name="Bangla Vision" tvg-logo="https://cdn.jsdelivr.net/gh/television-app/TeleVision-Assets@main/Banglavision.webp" group-title="Recorded TV",BANGLA VISION HD
 https://tvsen5.aynaott.com/tgUzrtunAFgdFb/index.m3u8
 
 
-            "name": "Bijoy Tv"
+            "Nname: "Bijoy Tv"
             "Channel No":(15)
             
 #EXTINF:-1 tvg-chno="15" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/bijoy-tv.png" group-title="SM_IPTV",BIJOY TV HD
@@ -126,7 +126,7 @@ https://drk6xq0vhn.gpcdn.net/hls/bijoy_tv.m3u8
 https://tvsen6.aynaott.com/N8Xfbsdh7654HFGAD/index.m3u8
 
 
-            "name": "Somoy Tv"
+            "Name": "Somoy Tv"
             "Channel No":(16)
             
 #EXTINF:-1 tvg-chno="16" tvg-id="somoy_tv" tvg-logo="https://cdn.jsdelivr.net/gh/television-app/TeleVision-Assets@main/Somoy%20TV.webp" group-title="Bangla",SOMOY TV
@@ -134,7 +134,7 @@ https://tvsen6.aynaott.com/N8Xfbsdh7654HFGAD/index.m3u8
 https://tvsen6.aynaott.com/4XcqdofghBNG/index.m3u8
 
 
-            "name": "Independent Tv"
+            "Name": "Independent Tv"
             "Channel No":(17)
             
 #EXTINF:-1 tvg-chno="17" tvg-id="independent_tv" tvg-logo="https://cdn.jsdelivr.net/gh/television-app/TeleVision-Assets@main/Independent.webp" group-title="Bangla",INDEPENDENT TV
@@ -143,7 +143,7 @@ http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=independent&sm=.m3u8
 https://tvsen6.aynaott.com/Wef2Vaevlignobggyul/index.m3u8
 
 
-            "name": "Maasranga Tv"
+            "Name": "Maasranga Tv"
             "Channel No":(18)
             
 #EXTINF:-1 tvg-chno="18" tvg-id="maasranga_hd" tvg-logo="https://cdn.jsdelivr.net/gh/television-app/TeleVision-Assets@main/Maasranga.webp" group-title="Bangla",MAASRANGA HD
@@ -153,7 +153,7 @@ https://tvsen6.aynaott.com/Wef2Vaevlignobggyul/index.m3u8
 https://mtv.sunplex.live/MAASRANGA/index.m3u8
 
 
-            "name": "Channel 24"
+            "Name": "Channel 24"
             "Channel No":(19)
             
 #EXTINF:-1 tvg-chno="19" tvg-id="channel_24" tvg-logo="https://cdn.jsdelivr.net/gh/television-app/TeleVision-Assets@main/Channel%2024.webp" group-title="Bangla",CHANNEL 24 HD
@@ -165,7 +165,7 @@ https://statiics.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF9
 https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channel24-sg-e8e.stream/tracks-v1a1/mono.m3u8
 
 
-            "name": "Channel 9"
+            "Name": "Channel 9"
             "Channel No":(20)
             
 #EXTINF:-1 tvg-chno="20" tvg-id="channel_9"tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/f/ff/Channel9_bd.svg/500px-Channel9_bd.svg.png" group-title="Bangla",CHANNEL 9 HD
