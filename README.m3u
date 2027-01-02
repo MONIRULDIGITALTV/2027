@@ -210,14 +210,14 @@ https://tvsen5.aynaott.com/TndtrtGfsRGB546hf/index.m3u8
             *NAME*: *G TV*
             *CHANNEL NO*:(26)
             
-#EXTINF:-1 tvg-ctvg-chno"26" tvg-id="gtv" tvg-logo= "https://cdn.jsdelivr.net/gh/television-app/TeleVision-Assets@main/Gazi%20TV.webp" group-title="Bangla",GTV HD
+#EXTINF:-1 tvg-ctvg-chno"26" tvg-id="gtv" tvg-logo="https://cdn.jsdelivr.net/gh/television-app/TeleVision-Assets@main/Gazi%20TV.webp" group-title="Bangla",GTV HD
 https://drk6xq0vhn.gpcdn.net/hls/gazi_tv_hd_720/index.m3u8
 
 
             *NAME*: *EKATTOR TV*
             *CHANNEL NO*:(27)
             
-#EXTINF:-1 tvg-chno="27" tvg-id="ekattor_tv" tvg-logo= "https://cdn.jsdelivr.net/gh/television-app/TeleVision-Assets@main/Ekattor%20TV.webp" group-title="Bangla",EKATTOR TV HD
+#EXTINF:-1 tvg-chno="27" tvg-id="ekattor_tv" tvg-logo="https://cdn.jsdelivr.net/gh/television-app/TeleVision-Assets@main/Ekattor%20TV.webp" group-title="Bangla",EKATTOR TV HD
 #https://nkafmbewiff.gpcdn.net/tile_1/master.m3u8
 https://tvsen6.aynaott.com/EWDrV5QskaARBN/index.m3u8
 https://nkafmbewiff.gpcdn.net/tile_1/master.m3u8
@@ -226,7 +226,7 @@ https://nkafmbewiff.gpcdn.net/tile_1/master.m3u8
             *NAME*: *ASIAN TV*
             *CHANNEL NO*:(28)
             
-#EXTINF:-1 tvg-chno="28" tvg-id="asiah_tv" tvg-logo= "https://cdn.jsdelivr.net/gh/television-app/TeleVision-Assets@main/Asian%20TV.webp" group-title="Bangla",ASIAN TV HD
+#EXTINF:-1 tvg-chno="28" tvg-id="asiah_tv" tvg-logo="https://cdn.jsdelivr.net/gh/television-app/TeleVision-Assets@main/Asian%20TV.webp" group-title="Bangla",ASIAN TV HD
 https://tvsen6.aynaott.com/pKb5kxftjhdfhAf/index.m3u8
 https://drk6xq0vhn.gpcdn.net/hls/asian_tv.m3u8
 
@@ -234,7 +234,7 @@ https://drk6xq0vhn.gpcdn.net/hls/asian_tv.m3u8
             *NAME*: *SA TV*
             *CHANNEL NO*:(29)
             
-#EXTINF:-1 tvg-chno="29" tvg-id="d07563b0-7580-4cbd-a7c9-e67535c0164a" tvg-name="SA TV" tvg-logo= "https://cdn.jsdelivr.net/gh/television-app/TeleVision-Assets@main/SATV.webp" group-title="Channels",SA TV HD
+#EXTINF:-1 tvg-chno="29" tvg-id="d07563b0-7580-4cbd-a7c9-e67535c0164a" tvg-name="SA TV" tvg-logo="https://cdn.jsdelivr.net/gh/television-app/TeleVision-Assets@main/SATV.webp" group-title="Channels",SA TV HD
 https://tvsen6.aynaott.com/rELXJLYUFGULIKkgytni/index.m3u8
 https://nkafmbewiff.gpcdn.net/tile_3/master.m3u8
 
@@ -242,7 +242,7 @@ https://nkafmbewiff.gpcdn.net/tile_3/master.m3u8
             *NAME*: *NAGORIK TV*
             *CHANNEL NO*:(30)
             
-#EXTINF:-1 tvg-chno="30" tvg-id="nagorik" tvg-logo= "https://cdn.jsdelivr.net/gh/television-app/TeleVision-Assets@main/Nagorik.webp" group-title="Bangla",NAGORIK TV 
+#EXTINF:-1 tvg-chno="30" tvg-id="nagorik" tvg-logo="https://cdn.jsdelivr.net/gh/television-app/TeleVision-Assets@main/Nagorik.webp" group-title="Bangla",NAGORIK TV 
 https://drk6xq0vhn.gpcdn.net/hls/nagorik_tv_hd_720/index.m3u8
 https://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/3802.ts
 
@@ -250,7 +250,7 @@ https://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/3802.ts
             *NAME*: *JAMUNA TV*
             *CHANNEL NO*:(31)
             
-#EXTINF:-1 tvg-chno="31" tvg-logo= "https://cdn.jsdelivr.net/gh/television-app/TeleVision-Assets@main/Jamuna%20TV.webp" group-title="SM_IPTV",JAMUNA TV 
+#EXTINF:-1 tvg-chno="31" tvg-logo="https://cdn.jsdelivr.net/gh/television-app/TeleVision-Assets@main/Jamuna%20TV.webp" group-title="SM_IPTV",JAMUNA TV 
 #https://drk6xq0vhn.gpcdn.net/hls/jamuna_tv.m3u8
 https://tvsen6.aynaott.com/KGdZEdA7qzsd/index.m3u8
 https://drk6xq0vhn.gpcdn.net/hls/jamuna_tv.m3u8
@@ -259,7 +259,7 @@ https://drk6xq0vhn.gpcdn.net/hls/jamuna_tv.m3u8
             *NAME*: *DEEPTO TV*
             *CHANNEL NO*:(32)
             
-#EXTINF:-1 tvg-chno="32"  tvg-id="0be12af9-e713-4c65-b4ed-b735793a0418" tvg-name="Deepto TV" tvg-logo= "https://imglink.cc/cdn/2ODX-FAGY4.png" group-title="Recorded TV",DEEPTO TV HD
+#EXTINF:-1 tvg-chno="32"  tvg-id="0be12af9-e713-4c65-b4ed-b735793a0418" tvg-name="Deepto TV" tvg-logo="https://imglink.cc/cdn/2ODX-FAGY4.png" group-title="Recorded TV",DEEPTO TV HD
 https://byphdgllyk.gpcdn.net/hls/deeptotv/index.m3u8
 #https://tvsen5.aynaott.com/tK2BNdfsdfsdf/index.m3u8
 https://nkafmbewiff.gpcdn.net/tile_6/master.m3u8
@@ -269,7 +269,7 @@ https://byphdgllyk.gpcdn.net/hls/deeptotv/index.m3u8
           *NAME*: *DBC NEWS*
           *CHANNEL NO*:(33)
         
-#EXTINF:-1 tvg-chno="33" tvg-id="dbc_news" tvg-logo= "https://cdn.jsdelivr.net/gh/television-app/TeleVision-Assets@main/DBC%20News.webp" group-title="Bangla",DBC NEWS
+#EXTINF:-1 tvg-chno="33" tvg-id="dbc_news" tvg-logo="https://cdn.jsdelivr.net/gh/television-app/TeleVision-Assets@main/DBC%20News.webp" group-title="Bangla",DBC NEWS
 #https://drk6xq0vhn.gpcdn.net/hls/dbc_news_720/index.m3u8
 https://tvsen6.aynaott.com/pF66TkzxfnunGS/index.m3u8
 
