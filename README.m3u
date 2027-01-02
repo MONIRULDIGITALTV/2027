@@ -210,7 +210,7 @@ https://tvsen5.aynaott.com/TndtrtGfsRGB546hf/index.m3u8
             *NAME*: *G TV*
             *CHANNEL NO*:(26)
             
-#EXTINF:-1 tvg-ctvg-chno"26" tvg-id="gtv" tvg-logo="" group-title="Bangla",GTV HD
+#EXTINF:-1 tvg-ctvg-chno"26" tvg-id="gtv" tvg-logo= "https://cdn.jsdelivr.net/gh/television-app/TeleVision-Assets@main/Gazi%20TV.webp" group-title="Bangla",GTV HD
 https://drk6xq0vhn.gpcdn.net/hls/gazi_tv_hd_720/index.m3u8
 
 
