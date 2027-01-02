@@ -250,7 +250,7 @@ https://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/3802.ts
             *NAME*: *JAMUNA TV*
             *CHANNEL NO*:(31)
             
-#EXTINF:-1 tvg-chno="31" tvg-logo="" group-title="SM_IPTV",JAMUNA TV 
+#EXTINF:-1 tvg-chno="31" tvg-logo= "https://cdn.jsdelivr.net/gh/television-app/TeleVision-Assets@main/Jamuna%20TV.webp" group-title="SM_IPTV",JAMUNA TV 
 #https://drk6xq0vhn.gpcdn.net/hls/jamuna_tv.m3u8
 https://tvsen6.aynaott.com/KGdZEdA7qzsd/index.m3u8
 https://drk6xq0vhn.gpcdn.net/hls/jamuna_tv.m3u8
