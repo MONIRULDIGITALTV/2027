@@ -234,7 +234,7 @@ https://drk6xq0vhn.gpcdn.net/hls/asian_tv.m3u8
             *NAME*: *SA TV*
             *CHANNEL NO*:(29)
             
-#EXTINF:-1 tvg-chno="29" tvg-id="d07563b0-7580-4cbd-a7c9-e67535c0164a" tvg-name="SA TV" tvg-logo="" group-title="Channels",SA TV HD
+#EXTINF:-1 tvg-chno="29" tvg-id="d07563b0-7580-4cbd-a7c9-e67535c0164a" tvg-name="SA TV" tvg-logo= "https://cdn.jsdelivr.net/gh/television-app/TeleVision-Assets@main/SATV.webp" group-title="Channels",SA TV HD
 https://tvsen6.aynaott.com/rELXJLYUFGULIKkgytni/index.m3u8
 https://nkafmbewiff.gpcdn.net/tile_3/master.m3u8
 
