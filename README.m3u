@@ -203,7 +203,7 @@ https://drk6xq0vhn.gpcdn.net/hls/nexus_tv.m3u8
             *NAME*: *T SPORTS*
             *CHANNEL NO*:(25)
             
-#EXTINF:-1 tvg-chno="25" tvg-logo="" group-title="T.Sports",T SPORTS HD
+#EXTINF:-1 tvg-chno="25" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/T_Sports_logo.svg/500px-T_Sports_logo.svg.png" group-title="T.Sports",T SPORTS HD
 https://tvsen5.aynaott.com/TndtrtGfsRGB546hf/index.m3u8
 
 
