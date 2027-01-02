@@ -226,7 +226,7 @@ https://nkafmbewiff.gpcdn.net/tile_1/master.m3u8
             *NAME*: *ASIAN TV*
             *CHANNEL NO*:(28)
             
-#EXTINF:-1 tvg-chno="28" tvg-id="asiah_tv" tvg-logo="" group-title="Bangla",ASIAN TV HD
+#EXTINF:-1 tvg-chno="28" tvg-id="asiah_tv" tvg-logo= "https://cdn.jsdelivr.net/gh/television-app/TeleVision-Assets@main/Asian%20TV.webp" group-title="Bangla",ASIAN TV HD
 https://tvsen6.aynaott.com/pKb5kxftjhdfhAf/index.m3u8
 https://drk6xq0vhn.gpcdn.net/hls/asian_tv.m3u8
 
